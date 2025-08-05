@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Games</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/946a1311f4.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  </head>
+  <body>
+    <nav>
+      <div class="topNavCnt">
+        <div class="logoCnt">
+          <a class="logo" href="index.html">
+            <i class="fa-brands fa-d-and-d-beyond logo"></i>
+          </a>
+        </div>
+        <div class="searchCnt">
+          <input type="search" class="searchBar" /><input
+            type="submit"
+            value=""
+            src="https://cdn2.hubspot.net/hubfs/4004166/bioticresearch_website_assets/images/search_icon.png"
+          />
+        </div>
+        <div class="buttonsCnt">
+          <a class="myAccount icon">
+            <i class="fa-solid fa-user"></i>
+          </a>
+          <a class="shoppingCart icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </a>
+        </div>
+      </div>
+      <div class="bottomNavCnt">
+        <ul class="categories">
+          <li id="categoriesShow">
+            <i class="fa-solid fa-bars"></i>
+            Categories
+            <ul id="categoriesList">
+              <li class="categoryItem">
+                <a href="games.html#adventure">Adventure</a>
+              </li>
+              <li class="categoryItem">
+                <a href="games.html#action">Action</a>
+              </li>
+              <li class="categoryItem">
+                <a href="games.html#rpg">RPG</a>
+              </li>
+              <li class="categoryItem">
+                <a href="games.html#puzzle">Puzzle</a>
+              </li>
+              <li class="categoryItem">
+                <a href="games.html#shooter">Shooter</a>
+              </li>
+              <li class="categoryItem">
+                <a href="games.html#racing">Racing</a>
+              </li>
+            </ul>
+          </li>
+          <li><a href="games.html#topgames">Top Games</a></li>
+          <li><a href="games.html#bestsellers">Bestsellers</a></li>
+        </ul>
+      </div>
+    </nav>
+    <section class="gamesListPage">
+      <div class="games-row"></div>
+    </section>
+    <section class="footer">
+      <div class="copyright">shadowDev.com</div>
+    </section>
+    <script type="module" src="gamesRender.js"></script>
+  </body>
+</html>

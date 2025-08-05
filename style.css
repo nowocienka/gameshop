@@ -1,0 +1,1927 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+
+}
+/*
+font-family: 'Inter', sans-serif;
+font-family: 'Lato', sans-serif;
+font-family: 'Roboto', sans-serif;
+*/
+
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(0, 0, 0);
+}
+
+.topNavCnt {
+    display: flex;
+    position: relative;
+    padding-top: 20px;
+}
+
+.logoCnt {
+    width: 25%;
+    display: flex;
+}
+
+.logo {
+    margin: auto;
+    height: 80px;
+    font-size: 80px;
+    color: rgb(255, 94, 0);
+}
+
+.searchCnt {
+    width: 50%;
+    display: flex;
+    position: relative;
+
+}
+
+.tableOfResults {
+    list-style-type: none;
+    position: absolute;
+    width: 50%;
+    top: 80px;
+    margin: 0 25%;
+    padding: 0;
+    z-index: 2;
+}
+
+.resultRow {
+    background-color: blue;
+    width: 85%;
+    margin: auto;
+    background-color: aliceblue;
+    border-bottom: 1px solid grey;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+.resultRowGenre {
+    font-weight: bold;
+}
+
+
+.resultRow:last-of-type{
+    border-radius: 0 0 5px 5px;
+}
+
+.resultRow:hover {
+    background-color: rgb(171, 176, 180);
+    cursor: pointer;
+}
+
+.buttonsCnt {
+    width: 25%;
+    display: flex;
+}
+
+.icon {
+    font-size: 3em;
+    color: rgb(255, 94, 0);
+    margin: auto;
+    cursor: pointer;
+}
+
+.icon:hover {
+    color: rgba(255, 94, 0, 0.589);
+}
+
+.searchCnt > input[type="search"] {
+    height: 40px;
+    font-size: 14px;
+    /*background-image: url(https://cdn2.hubspot.net/hubfs/4004166/bioticresearch_website_assets/images/search_icon.png);*/
+
+    padding-left: 10px;
+    background-color: #fff;
+    border: 1px solid white;
+    box-shadow: none;
+    margin: auto;
+    width: 80%;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+    margin-right: 0;
+}
+
+.searchCnt > input[type="submit"]{
+    content:"";
+    height: 40px;
+    font-size: 14px;
+    background-image: url("https://cdn2.hubspot.net/hubfs/4004166/bioticresearch_website_assets/images/search_icon.png");
+    background-repeat: no-repeat;
+    background-position: left center;
+    padding-left: 40px;
+    background-color: #fff;
+    border: 1px solid white;
+    box-shadow: none;
+    margin: auto;
+    border-radius: 0 5px 5px 0;
+    outline: none;
+    margin-left:0;
+    cursor: pointer;
+}
+
+.searchCnt > input[type="submit"]:hover {
+    color: rgb(255, 94, 0);
+}
+
+
+.bottomNavCnt > ul {
+    display: flex;
+    list-style-type: none;
+    justify-content: space-evenly;
+    margin-bottom: 0;
+}
+
+.bottomNavCnt > ul > li {
+    border-bottom: none;
+    border-radius: 5px 5px 0 0;
+    padding: 10px 10px 0 10px;
+    font-size: 1.5em;
+    align-items: end;
+    background-color: rgb(60, 60, 60);
+}
+
+.bottomNavCnt > ul > li > a{
+    text-decoration: none;
+    color: black;
+}
+
+.bottomNavCnt > ul > li > a:hover{
+    color: rgb(255, 94, 0);
+}
+
+.bottomNavCnt > ul > li:hover {
+    color: rgb(255, 94, 0);
+    border-bottom: none;
+    box-sizing: border-box;
+    background-color: rgb(60, 60, 60, 0.5);
+    cursor: pointer;
+}
+
+.bottomNavCnt > ul > li > ul {
+    list-style-type: none;
+    display: none;
+    position: absolute;
+    z-index: 1;
+    list-style-type: none;
+    padding: 0;
+    font-size: 0.75em;
+    background-color:rgba(128, 128, 128, 0.726);
+    border-radius: 0 0 5px 5px;
+    padding: 0 18px;
+    box-sizing:border-box;
+    width: inherit;
+    margin-left: -10px;
+
+}
+
+.bottomNavCnt > ul > li > ul > li {
+    border-bottom: 1px solid rgb(98, 98, 98);
+    padding: 1px 23px;
+    margin:5px 0;
+    display:grid;
+}
+
+.bottomNavCnt > ul > li > ul > li > a { 
+    text-decoration: none;
+    color: rgb(255, 94, 0);
+    justify-self: center;
+}
+
+.bottomNavCnt > ul > li > ul > li:hover {
+    background-color: rgba(128, 128, 128, 0.626);
+    border-radius: 5px;
+}
+
+.bottomNavCnt > ul > li > ul :nth-last-child(1){
+    border-bottom: none;
+}
+
+
+/* SLIDER */
+
+figure {
+    margin: 0;
+}
+
+#mainSlider {
+    position: relative;
+}
+
+.slider {
+    display: flex;
+}
+
+.sliderPicture {
+    width: 100%;
+}
+
+.navigator {
+    position: absolute;
+    bottom: 2em;
+    right: 50%;
+    transform: translateX(40%);
+}
+
+
+
+.sliderPrevButton {
+    position: absolute;
+    top: 50%;
+    left: 25px;
+    transform: translateY(-50%);
+    font-size: 2em;
+    width: 50px;
+    height: 50px;
+    border: 1px solid white;
+    border-radius: 100%;
+    flex-wrap: wrap;
+    align-content: center;
+    display: flex;
+}
+
+.sliderPrevButton:hover {
+    background-color: rgba(128, 128, 128, 0.626);
+    cursor: pointer;
+}
+
+.navbutton {
+    margin:auto;
+}
+
+.sliderNextButton {
+    position: absolute;
+    top: 50%;
+    right: 25px;
+    transform: translateY(-50%);
+    font-size: 2em;
+    width: 50px;
+    height: 50px;
+    border: 1px solid white;
+    border-radius: 100%;
+    flex-wrap: wrap;
+    align-content: center;
+    display: flex;
+}
+
+.sliderNextButton:hover {
+    background-color: rgba(128, 128, 128, 0.626);
+    cursor: pointer;
+}
+
+.slideIndex {
+    float: left;
+    list-style-type: none;
+    margin: 0 1em 0 0;
+    padding: 0;
+    width: 15px;
+    height: 15px;
+    border: 1px solid white; 
+    border-radius: 100%;
+    -webkit-transition: all 500ms linear;
+    transition: all 500ms linear;
+}
+
+.slideIndex:hover {
+    cursor: pointer;
+}
+
+.active {
+    background: white;
+    transform: scale(1.5);
+}
+
+.slideIndex > span {
+    display: none;
+}
+
+
+/* WHY WE SECTION */
+
+
+.whyWe {
+    display: flex;
+    overflow: scroll;
+    overflow-y:hidden;
+    align-items: baseline;
+    padding: 5% 0;
+    
+    
+
+}
+
+.whyWeElement {
+    width: 25%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    min-width: 250px;
+    min-height: 140px;
+    margin-left: 1px;
+}
+
+.whyWeElement:hover {
+    border: 1px solid rgb(60,60,60);
+    border-radius: 10px;
+    background-color: rgba(60, 60, 60, 0.2);
+    cursor: pointer;
+
+}
+
+.whyWeTitleCnt{
+    width:95%;
+    display: flex;
+    padding: 5px;
+}
+
+.whyWeTitle {
+    width: 70%;
+    margin: auto;
+    text-align:left;
+    padding:10px;
+}
+
+.whyWeIconCnt{
+    width: 30%;
+    display: flex;
+}
+
+.whyWeIcon {
+    font-size: 2em;
+    margin: auto;
+    color: rgb(255, 94, 0);
+}
+
+.whyWeDesc {
+    width: 100%;
+    padding: 5px 10px;
+    margin: auto;
+    box-sizing: border-box;
+}
+
+.whyWeDesc > p {
+    margin: 10px 0;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* DAY OFFER SECTION */
+
+.dayOffer {
+    padding: 10%;
+    background-color: rgb(45, 45, 45);
+    z-index: -100;
+    position:relative;
+}
+
+/*
+.dayOfferBackgroundCnt {
+    padding: 10%;
+    background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0)),
+    url("./pictures/day-offer/background.jpg");
+    background-size: cover;
+    height: 500px;
+}
+*/
+
+.dayOfferCnt {
+    position: relative;
+}
+
+.pickgradient {
+    display:inline-block;
+    background: -moz-linear-gradient(left, rgba(0,0,0,0) 0%, rgba(0,0,0,0.65) 100%); /* FF3.6+ */
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,rgba(0,0,0,0.65)), color-stop(100%,rgba(0,0,0,0))); /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(left, rgba(0,0,0,0) 0%,rgba(0,0,0,0.65) 100%); /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(left, rgba(0,0,0,0) 0%,rgba(0,0,0,0.65) 100%); /* Opera 11.10+ */
+    background: -ms-linear-gradient(left, rgba(0,0,0,0) 0%,rgba(0,0,0,0.65) 100%); /* IE10+ */
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.95) 30%,rgba(0, 0, 0, 0) 100%); /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#a6000000', endColorstr='#00000000',GradientType=0 ); /* IE6-9 */
+}   
+
+
+.dayOfferBackground {
+    width: 100%;
+    position: relative;
+    z-index: -1 !important;
+}
+
+.dayOfferHeader {
+    position: absolute;
+    top: 15%;
+    color: white;
+    left: 15%;
+    font-size: 2em;
+    letter-spacing: .1em;
+}
+
+.dayOfferHeader {
+    margin-bottom: 0;
+}
+
+.timeCounter {
+    position: absolute;
+    top: 30%;
+    left: 15%;
+    display: flex;
+    min-width:230px;
+    justify-content: space-between;
+    margin: 3% 0;
+}
+
+.timeCounterHr{
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    border-radius: 5px;
+    font-size: 3.3em;
+    font-weight: 700;
+    letter-spacing: -3px;
+}
+
+.timeCounterMin{
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    border-radius: 5px;
+    font-size: 3.3em;
+    font-weight: 700;
+    letter-spacing: -3px;
+}
+
+.timeCounterSec{
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    border-radius: 5px;
+    font-size: 3.3em;
+    font-weight: 700;
+    letter-spacing: -3px;
+}
+
+.hourCnt::before {
+    content: "";
+    transform: translateY(30px);
+    border-bottom: 1px solid white;
+    width:60px;
+    position:relative;
+    display:block;
+}
+
+.minCnt::before {
+    content: "";
+    transform: translateY(30px);
+    border-bottom: 1px solid white;
+    width:60px;
+    position:relative;
+    display:block;
+}
+
+.secCnt::before {
+    content: "";
+    transform: translateY(30px);
+    border-bottom: 1px solid white;
+    width:60px;
+    position:relative;
+    display:block;
+}
+
+.timeDesc {
+    color: white;
+    display: block;
+    text-align: center;
+    font-size: 0.7em;
+}
+
+.productInfo {
+    position: absolute;
+    bottom:20%;
+    left: 15%;
+    display: flex;
+}
+
+.dayOfferCover {
+    height: 200px;
+    border-radius: 10px;
+}
+
+.productDesc {
+    padding: 0 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.productName {
+    color: white;
+    font-size: 1.4em;
+    margin: 5px 0;
+}
+
+.productFormat {
+    color: white;
+    margin: 5px 0;
+    font-size: 1.2em;
+}
+
+.progressBarDesc {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.progressBarCnt {
+    margin: 5px 0;
+
+}
+
+.progressBar {
+    display:flex;
+    width:100%;
+    border: 1px solid white;
+}
+
+.progressBarLeft{
+    width:60%;
+    background-color:rgb(255, 94, 0);
+    height: 5px;
+}
+
+.progressBarSold{
+    width: 40%;
+    background-color: black;
+    height:5px;
+
+}
+
+.promoPrice {
+    color: rgb(255, 94, 0);
+    margin: 5px 0;
+    font-size: 2.2em;
+    font-weight:700;
+}
+
+.price {
+    color: white;
+    font-size: 1.2em;
+    margin:0;
+    width:fit-content;
+    font-weight:100;
+}
+
+.price::before {
+    content:"";
+    display:block;
+    transform: translateY(0.7em) rotate(10deg);
+    border-bottom: 2px solid red;
+}
+
+.priceCnt {
+    display: flex;
+}
+
+.prices {
+    display: flex;
+    flex-direction: column;
+}
+
+.discount {
+    color: white;
+    align-self:center;
+    margin:auto;
+    font-size: 1.2em;
+    border: 1px solid red;
+    border-radius: 5px;
+    padding: 2px 5px;
+    background-color: rgb(180, 69, 69);
+}
+
+.dayOfferBuyButtonCnt {
+    margin-left: 4em;
+    position:absolute;
+    top:60%;
+    right: 20%;
+
+}
+
+.dayOfferBuyButton {
+    padding: 5px;
+    width: 160px;
+    height:40px;
+    margin-bottom: 20%;
+    background-color: rgb(6, 97, 6);
+    border:none;
+    border-radius: 5px;
+    color:white;
+    font-size: 1.4em;
+    font-weight: 600;
+    letter-spacing:1px;
+    transition: 0.5s ease-in-out;
+}
+
+.dayOfferBuyButton:hover {
+    cursor: pointer; 
+    width: 164px;
+    height: 40px; 
+    background-color: rgb(6, 153, 6);
+    font-weight: 700;
+    font-size:1.5em;
+}
+
+/* PROMOTIONS SECTION */
+
+.promotions{
+    position: relative;
+    height: fit-content;
+    overflow: hidden;
+}
+
+.promotionsCnt {
+    display: flex;
+    width: 200vw;
+}
+
+.promotionsAllBtn {
+    position: absolute;
+    top: 15%;
+    right: 7%;
+    padding: 10px 25px;
+    cursor: pointer;
+    border: 2px solid rgb(255, 94, 0);
+    border-radius: 5px;
+    font-weight: bold;
+    background-color: rgba(128, 128, 128, 0.126);
+}
+
+.promotionsAllBtn:hover {
+    background-color: rgba(128, 128, 128, 0.176);
+}
+
+.promotionSlide{
+    width:100vw;
+    padding: 3% 5%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    max-height: 500px;
+    row-gap: 20px;
+    align-content: space-around;
+}
+
+.promotionsHeader {
+    font-size: 2.2em;
+    padding: 3% 10% 0;
+    color: rgb(255, 94, 0);
+    font-weight: 500;
+    text-align: center;
+}
+
+.promotionItemCover {
+    height: 200px;
+}
+
+.promotionItem {
+    display: flex;
+    height: 200px;
+    border: 1px solid rgba(128, 128, 128, 0.626);
+    background-color: rgba(128, 128, 128, 0.126);
+    max-width: 370px;
+    justify-content: space-around;
+    position: relative;
+}
+
+.promotionItem:hover {
+    background-color: rgba(128, 128, 128, 0.176);
+    cursor: pointer;
+}
+
+.promotionItemDesc {
+    padding: 0 0 0 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+}
+
+.promotionItemLowerPrice {
+    font-size: 2em;
+    color: rgb(255, 94, 0);
+    font-weight: 500;
+}
+
+.promotionItemRegularPrice {
+    font-size: 1.3em;
+    font-weight: 300;
+}
+
+.promotionItemRegularPrice::before {
+    content:"";
+    display:block;
+    transform: translateY(0.7em) rotate(10deg);
+    border-bottom: 1.5px solid red;
+}
+
+.promotionItemName {
+    font-size: 1.5em;
+}
+
+.promotionDiscount {
+    font-size: 1.2em;
+    align-self: center;
+    border: 1px solid red;
+    border-radius: 5px;
+    padding: 2px 5px;
+    background-color: rgb(180 69, 69);
+    color: white;
+    margin: 15px;
+}
+
+.promoDayOffer {
+    position: absolute;
+    font-size: 1.2em;
+    border: 1px solid red;
+    border-radius: 5px;
+    padding: 2px 5px;
+    background-color: rgb(180 69, 69);
+    color: white;
+    left: 0;
+}
+.discountCnt {
+    display: flex;
+    justify-content: space-between;
+}
+
+.promoPrevButton {
+    position: absolute;
+    top: 50%;
+    left: 25px;
+    transform: translateY(50%);
+    font-size: 2em;
+    width: 50px;
+    height: 50px;
+    border: 1px solid rgba(128, 128, 128, 0.626);
+    background-color: rgba(128, 128, 128, 0.126);
+    border-radius: 100%;
+    flex-wrap: wrap;
+    align-content: center;
+    display: flex;
+    z-index: 2;
+}
+
+
+.promoNextButton {
+    position: absolute;
+    top: 50%;
+    right: 25px;
+    transform: translateY(50%);
+    font-size: 2em;
+    width: 50px;
+    height: 50px;
+    border: 1px solid rgba(128, 128, 128, 0.626);
+    background-color: rgba(128, 128, 128, 0.126);
+    border-radius: 100%;
+    flex-wrap: wrap;
+    align-content: center;
+    display: flex;
+    z-index: 2;
+}
+
+.promoPrevButton:hover {
+    background-color: rgba(128, 128, 128, 0.226);
+    cursor: pointer;
+}
+
+.promoNextButton:hover {
+    background-color: rgba(128, 128, 128, 0.226);
+    cursor: pointer;
+}
+
+.promoNavigator {
+    position: absolute;
+    bottom: 1em;
+    right: 50%;
+    transform: translateX(40%);
+}
+
+.promoSlideIndex {
+    float: left;
+    list-style-type: none;
+    margin: 0 1em 0 0;
+    padding: 0;
+    width: 25px;
+    height: 25px;
+    border: 1px solid rgba(128, 128, 128);
+    border-radius: 100%;
+    -webkit-transition: all 500ms linear;
+    transition: all 500ms linear;
+}
+.promoSlideIndex[data-index="0"] {
+    background-color:black;
+}
+
+
+
+.promoSlideIndex:hover {
+    cursor: pointer;
+}
+
+.promoSlideIndex > span {
+    display: none;
+    cursor: pointer;
+}
+
+
+/*SUBSCRIBE SECTION*/
+
+.subscription {
+    position: relative;
+}
+
+.subscriptionBackgroundCnt {
+    min-height:400px;
+    height: 75vh;
+}
+
+.subscriptionBackground {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right;
+    position: relative;
+    z-index: -1;
+}
+
+.subscriptionCnt {
+    position: absolute;
+    width: 80%;
+    height: 60%;
+    top:20%;
+    left: 10%;
+    background-color: rgba(128, 128, 128, 0.621);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.subscriptionHeader {
+    font-size: 2em;
+    text-align: center;
+}
+
+.subscriptionInput {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.subscriptionInput > input[type="mail"]{
+    width: 60%;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    padding-left:15px;
+    border: 2px solid rgba(255, 94, 0, 0);
+
+}
+
+.subscriptionInput > input[type="mail"]:focus{
+    border: 2px solid rgb(255, 94, 0);
+}
+
+.subscriptionInput > button {
+    font-size: 1.1em;
+    border-radius: 5px;
+    border: none;
+}
+
+.subscriptionInput > button:hover {
+    cursor: pointer;
+    color: rgb(255, 94, 0);
+    border: 1px solid rgb(255, 94, 0);
+
+}
+
+.subscriptionDesc {
+    text-align: center;
+    margin:10px;
+}
+
+/*NEWS SECTION*/
+
+.news {
+    position: relative;
+    overflow: hidden;;
+}
+
+.newsCnt {
+    display:flex;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.newsSlide {
+    width: 100vw;
+    padding: 3% 5%;
+    display: flex;
+    max-height: 500px;
+    justify-content: space-evenly;
+
+}
+
+.newsHeader {
+    font-size: 2.2em;
+    padding: 3% 10% 0;
+    color: rgb(255, 94, 0);
+    font-weight: 500;
+    text-align: center;
+}
+
+.newsItem {
+    width:25%;
+    border: 1px solid rgba(128, 128, 128, 0.626);
+}
+
+.newsItem:hover {
+    background-color: rgba(128,128,128,0.326);
+    cursor: pointer;
+}
+
+
+.newsItemImg {
+    width:100%;
+    object-fit:cover;
+    object-position: center;
+}
+
+.newsItemDesc {
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.newsItemName {
+    font-size: 1.1em;
+    text-align: center;
+    padding-bottom: 5px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.626);
+}
+
+.newsItemProducer {
+    font-size: 1.1em;
+    font-style: italic;
+    text-align: center;
+    padding-bottom: 5px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.626);
+}
+
+.newsItemReleaseDate {
+    font-size: 1.1em;
+    text-align: center;
+    padding-bottom:5px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.626);
+}
+
+.newsItemPrice {
+    font-size: 1.1em;
+    text-align: center;
+}
+
+.newsNextButton {
+    position: absolute;
+    top: 50%;
+    right: 25px;
+    transform: translateY(50%);
+    font-size: 2em;
+    width: 50px;
+    height: 50px;
+    border: 1px solid rgba(128, 128, 128, 0.626);
+    background-color: rgba(128, 128, 128, 0.126);
+    border-radius: 100%;
+    flex-wrap: wrap;
+    align-content: center;
+    display: flex;
+    z-index: 2;
+}
+
+.newsPrevButton {
+    position: absolute;
+    top: 50%;
+    left: 25px;
+    transform: translateY(50%);
+    font-size: 2em;
+    width: 50px;
+    height: 50px;
+    border: 1px solid rgba(128, 128, 128, 0.626);
+    background-color: rgba(128, 128, 128, 0.126);
+    border-radius: 100%;
+    flex-wrap: wrap;
+    align-content: center;
+    display: flex;
+    z-index: 2;
+}
+
+.newsPrevButton:hover {
+    background-color: rgba(128, 128, 128, 0.626);
+    cursor: pointer;
+}
+
+.newsNextButton:hover {
+    background-color: rgba(128, 128, 128, 0.626);
+    cursor: pointer;
+}
+
+.newsAllBtn {
+    position: absolute;
+    top: 15%;
+    right: 7%;
+    padding: 10px 25px;
+    cursor: pointer;
+    border: 2px solid rgb(255, 94, 0);
+    border-radius: 5px;
+    font-weight: bold;
+    background-color: rgba(128, 128, 128, 0.126);
+}
+
+.newsAllBtn:hover {
+    background-color: rgba(128, 128, 128, 0.176);
+}
+
+/* FOOTER SECTION */
+
+.footer {
+    display: grid;
+    width: 100%;
+    height: 50px;
+    background-color: black;
+    color: white;
+}
+
+.copyright {
+    text-align: center;
+    align-self: center;
+}
+
+.copyright:hover {
+    color: rgb(255, 94, 0);
+    cursor: pointer;
+}
+
+
+/*GAMES PAGE*/
+
+.gamesListPage {
+    background-color: rgb(45, 45, 45);
+}
+
+.games-row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gameItem {
+    position: relative;
+    display: flex;
+    width:60%;
+    margin: 5% 5% 0;
+    border-radius: 5px;
+    border: 1px solid rgba(128, 128, 128, 0.626);
+    background-color: aliceblue;
+    box-shadow: 0px 0px 10px aliceblue;
+}
+
+.gameItem:hover {
+    background-color: #f0f8ffc2;
+    cursor: pointer;
+}
+
+.gameItem:last-of-type {
+    margin: 5%;
+}
+
+.gameImgCnt {
+    width: 50%;
+    display: grid;
+}
+
+
+.gameItemImg {
+    width:100%;
+    min-height: 100%;
+    object-fit:cover;
+    object-position: center;
+    border-radius: 5px 0 0 5px;
+}
+
+.gameItemDesc {
+    width:50%;
+    row-gap:5px;
+    margin: auto;
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.gameItemName {
+    font-size: 1.7em;
+    text-align: center;
+    padding-bottom: 5px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.626);
+}
+
+.gameItemProducer {
+    font-size: 1.1em;
+    font-style: italic;
+    text-align: center;
+    padding-bottom: 5px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.626);
+}
+
+.gameItemReleaseDate {
+    font-size: 1.2em;
+    text-align: center;
+    padding-bottom:5px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.626);
+}
+
+.gameItemPrice {
+    font-size: 1.1em;
+    text-align: center;
+}
+
+.smallPln {
+    font-size: 0.4em;
+}
+
+.gameItemGenres {
+    display: flex;
+    column-gap: 5px;
+    justify-content: center;
+    flex-wrap: wrap;
+    row-gap: 5px;
+}
+
+.genreRacing {
+    border: 2px solid rgb(255, 255, 0);
+    width: fit-content;
+    border-radius: 5px;
+    padding: 3px;
+    font-weight: bold;
+    background-color: rgba(255, 255, 0, 0.651);
+}
+
+.genreShooter {
+    border: 2px solid rgb(255, 38, 0);
+    width: fit-content;
+    border-radius: 5px;
+    padding: 3px;
+    font-weight: bold;
+    background-color: rgba(255, 38, 0, 0.651);
+}
+
+.genreAdventure {
+    border: 2px solid rgb(60, 255, 0);
+    width: fit-content;
+    border-radius: 5px;
+    padding: 3px;
+    font-weight: bold;
+    background-color: rgba(60, 255, 0, 0.651);
+}
+
+.genreAction {
+    border: 2px solid rgb(255, 191, 0);
+    width: fit-content;
+    border-radius: 5px;
+    padding: 3px;
+    font-weight: bold;
+    background-color: rgba(255, 191, 0, 0.651);
+}
+
+.genreRPG {
+    border: 2px solid rgb(0, 42, 255);
+    width: fit-content;
+    border-radius: 5px;
+    padding: 3px;
+    font-weight: bold;
+    background-color: rgba(0, 42, 255, 0.651);
+}
+
+.genrePuzzle {
+    border: 2px solid rgb(0, 174, 255);
+    width: fit-content;
+    border-radius: 5px;
+    padding: 3px;
+    font-weight: bold;
+    background-color: rgba(0, 174, 255, 0.651);
+}
+
+.genrePlatformer {
+    border: 2px solid rgb(107, 59, 173);
+    width: fit-content;
+    border-radius: 5px;
+    padding: 3px;
+    font-weight: bold;
+    background-color: rgba(107, 59, 173, 0.651);
+}
+
+.genreIndie {
+    border: 2px solid rgb(41, 105, 97);
+    width: fit-content;
+    border-radius: 5px;
+    padding: 3px;
+    font-weight: bold;
+    background-color: rgba(41, 105, 97, 0.651);
+}
+
+.genreMM {
+    border: 2px solid rgb(180, 117, 172);
+    width: fit-content;
+    border-radius: 5px;
+    padding: 3px;
+    font-weight: bold;
+    background-color: rgba(180, 117, 172, 0.651);
+}
+
+.priceRatingRow {
+    display: flex;
+}
+
+.gameItemPriceCnt {
+    width: 75%;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.gameItemRating {
+    width: 25%;
+    text-align: center;
+    margin: auto;
+    font-size: 1.5em;
+    font-weight: 500;
+}
+
+.noRating{
+    font-size: 0.9em !important;
+    border: 2px solid black;
+    width: 77px;
+    height: 50px;
+    box-sizing: border-box;
+    padding: 5px;
+}
+
+.highRating {
+    border: 2px solid green;
+    background-color: #79df79;
+    width: 70px;
+    height: 50px;
+    justify-self: center;
+    padding: 8px;
+    box-sizing: border-box;  
+}
+
+.highDescRating {
+    border: 3px solid green;
+    background-color: #79df79;
+}
+
+.mediumRating {
+    border: 2px solid orange;
+    background-color: rgb(212, 164, 75);
+    width: 70px;
+    height: 50px;
+    justify-self: center;
+    padding: 8px;
+    box-sizing: border-box;  
+}
+
+.mediumDescRating {
+    border: 3px solid orange;
+    background-color: rgb(212, 164, 75);
+}
+
+.lowRating {
+    border: 2px solid red;
+    background-color: rgb(161, 70, 70);
+    width:70px;
+    height: 50px;
+    justify-self: center;
+    padding: 8px;
+    box-sizing: border-box;  
+}
+
+.lowDescRating {
+    border: 2px solid red;
+    background-color: rgb(161, 70, 70);
+}
+
+.gameItemRegularPrice {
+    width: fit-content;
+    align-self: flex-end;
+    margin: 10px 0;
+}
+
+.gameItemPromotionPrice {
+    font-size: 3em;
+    width: 40%;
+    text-align: center;
+    color: rgb(255, 94, 0);
+    font-weight: 500;
+}
+
+.gameItemDiscount {
+    width: fit-content;
+    align-self: center;
+    font-size: 1.2em;
+    align-self: center;
+    border: 1px solid red;
+    border-radius: 5px;
+    padding: 2px 5px;
+    background-color: rgb(180 69, 69);
+    color: white;
+    margin: 15px;
+}
+
+.gameItemPrice {
+    width: fit-content;
+    font-size: 3em;
+    width: 40%;
+    text-align: center;
+    color: rgb(255, 94, 0);
+    font-weight: 500;
+}
+
+.gameItemRegularPrice:before {
+    content: "";
+    display: block;
+    transform: translateY(0.7em) rotate(10deg);
+    border-bottom: 1.5px solid red;
+}
+
+/* GAMESITE */
+.gameCnt{
+    background-image: url("./pictures/backgrounds/rdr2.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+.gameSection {
+    width: 70%;
+    background-color: aliceblue;
+    margin: auto;
+    box-shadow: inset 0px 20px 35px -9px rgb(0 0 0);
+}
+
+.gameSectionHeader {
+    display: flex;
+    row-gap: 0px;
+    padding: 3% 5% 3% 5%;
+}
+
+.gameHeaderDescription {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    justify-content: space-around;
+}
+
+.descriptionTitle {
+    font-size: 2.7em;
+    font-weight: 700;
+}
+
+.descriptionProducer {
+    font-size: 2em;
+    font-weight: 300;
+}
+
+.descriptionReleased {
+    font-size: 1.4em;
+    font-weight: 200;
+}
+
+.descriptionGenres {
+    display: flex;
+    column-gap: 10px;
+}
+
+.gameHeaderCover {
+    margin: auto;
+    margin-right: 0;
+}
+
+.descriptionCover {
+    margin: auto;
+    height: 300px;
+    border-radius: 5px;
+}
+
+.descriptionPriceRating {
+    display:flex
+}
+
+.descriptionPrice {
+    width: 100%;
+    font-size: 1.6em;
+}
+
+.descriptionPriceCnt {
+    width: 90%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.descriptionRegularPrice {
+    width: fit-content;
+    align-self: flex-end;
+    margin: 10px 0;
+}
+
+.descriptionRegularPrice:before {
+    content: "";
+    display: block;
+    transform: translateY(0.7em) rotate(10deg);
+    border-bottom: 1.5px solid red;
+}
+
+.descriptionPromotionPrice {
+    font-size: 3em;
+    width: 40%;
+    text-align: center;
+    color: rgb(255, 94, 0);
+    font-weight: 500;
+}
+
+.descriptionDiscount {
+    width: fit-content;
+    align-self: center;
+    font-size: 1.2em;
+    align-self: center;
+    border: 3px solid red;
+    border-radius: 5px;
+    padding: 2px 5px;
+    background-color: rgb(180 69, 69);
+    color: white;
+    margin: 15px;
+}
+
+.descriptionRating {
+    text-align: center;
+    margin: auto;
+    font-size: 2.5em;
+    font-weight: 500;
+    padding: 0;
+    width: 90px;
+    height: 50px;
+    box-sizing: border-box;
+    margin-bottom: 0px;
+}
+
+.gameSectionBody {
+    padding: 2% 5%;
+    position: relative;
+}
+
+.gameBodyText {
+    font-size: 1.1em;
+}
+
+.gameBodyPictures {
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+    position: relative;
+    padding: 0px 2%;
+}
+
+.gameBodyPicturesFullSize {
+    padding: 0%;
+}
+
+.gameScreenCnt {
+    min-width: 30%;
+    margin-right: 5%;
+    transition: 1s ease-in-out;
+    margin-top: auto;
+    margin-bottom: auto;
+    transform: translateX(0%);
+}
+
+.gameScreenCntFullSize {
+    z-index: 99;
+    margin: auto;
+    transform: translateX(0%) !important;
+    transition: 0.25s ease-in-out;
+    padding: 0% 5%;
+}
+
+.gameScreen {
+    width: 100%;
+}
+
+.gameScreenFullSize {
+    width: 100%;
+    opacity: 1 !important;
+    margin: auto;
+}
+
+.gameScreen:hover {
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+.screenShootCnt {
+    width: 80%;
+    margin: auto;
+    position: absolute;
+    left: 10%;
+    bottom: 0%;
+    display: none;
+}
+
+.screenShootImg {
+    width: 100%;
+}
+
+.gameScreenCloseBtn {
+    display: none;
+    position: absolute;
+    right: 6%;
+    color: white;
+    font-size: 50px;
+}
+
+.gameScreenCloseBtn:hover {
+    cursor: pointer;
+    color: grey
+}
+
+.prevScButton {
+    display: none;
+    position: absolute;
+    left: 0;
+    bottom: 45%;
+    width: 2%;
+    margin-top: auto;
+    text-align: left;
+}
+
+.nextScButton {
+    position: absolute;
+    right: 0;
+    bottom: 45%;
+    width: 2%;
+    margin-top: auto;
+    text-align: right;
+}
+
+.prevScButton:hover {
+    cursor: pointer;
+    color: grey;
+}
+
+.nextScButton:hover {
+    cursor: pointer;
+    color: grey;
+}
+
+/*media-queries*/
+
+@media screen and (min-width: 1300px)  {
+
+    .dayOfferHeader {
+        font-size: 3.5em;
+    }
+
+    .timeCounter{
+        min-width: 290px;
+        margin: 5% 0;
+    }
+
+    .hourCnt::before {
+        transform: translateY(40px);
+        width:80px;
+    }
+
+    .minCnt::before {
+        transform: translateY(40px);
+        width:80px;
+    }
+
+    .secCnt::before {
+        transform: translateY(40px);
+        width:80px;
+    }
+    
+    .timeCounterSec, .timeCounterMin, .timeCounterHr{
+        height: 80px;
+        width: 80px;
+        font-size: 4.3em;
+    }
+    
+    .timeDesc {
+        font-size: larger;
+    }
+
+    .dayOfferCover{
+        height:250px;
+    }
+    
+    .productName{
+        font-size:2.4em;
+    }
+    
+    .productFormat{
+        font-size: 2em;
+    }
+
+    .progressBarDesc{
+        font-size: larger;
+    }
+
+    .promoPrice{
+        font-size: 2.8em;
+    } 
+
+    .price {
+        font-size:1.8em
+    }
+    
+    .price::before {
+       transform: translateY(0.7em) rotate(13deg)
+    }
+    
+}
+
+@media screen and (min-width: 1500px) {
+    .dayOfferBuyButtonCnt{
+        right: 30%;
+        width: 180px;
+        height: 60px;
+    }    
+} 
+
+@media screen and (max-width: 800px) {
+    .gameItem {
+        width: 90%;
+    }
+
+    .gameItemDesc {
+        width: 60%;
+    }
+
+    .priceRatingRow {
+        font-size: 0.9em;
+    }
+
+    .gameItemRating {
+        width: 50px;
+        height: 40px;
+        padding: 6px;
+        margin: 0px;
+    }
+
+    .gameItemPriceCnt {
+        width: 80%;
+    }
+}
+
+
+@media screen and (max-width: 900px){
+    .gameSection {
+        width: 90%;
+    }
+
+    .gameHeaderDescription {
+        font-size: 0.8em;
+    }
+
+    .descriptionPriceRating {
+        font-size: 0.9em;
+    }
+
+    .descriptionRating {
+        width: 60px;
+        height: 40px;
+        padding: 3px;
+    }
+
+    .descriptionCover {
+        height: 250px;
+    }
+
+    .newsSlide {
+        padding: 3% 1%;
+    }
+
+    .dayOfferBuyButtonCnt {
+        right: 7%;
+    }
+}
+
+@media screen and (max-width: 1135px){
+    .gameSection {
+        width: 80%;
+    }
+
+    .gameHeaderDescription {
+        font-size: 0.9em;
+    }
+
+    .gameItem {
+        width: 80%;
+    }
+
+    .gameItemRating {
+        font-size: 1.3em;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .newsItem{
+        width: 40%;
+    }
+
+    .newsAllBtn {
+        top: 25%;
+    }
+
+    .subscriptionCnt {
+        width: 90%;
+        left: 5%;
+    }
+
+    .promotionSlide {
+        padding: 3% 3%;
+    }
+
+    .promoNextButton {
+        right: 5px;
+    }
+
+    .promoPrevButton {
+        left: 5px;
+    }
+
+    .promotionItemDesc {
+        font-size: 0.8em;
+    }
+
+    .promotionItemRegularPrice {
+        width: 33%;
+    }
+
+    .promotionDiscount {
+        margin: 10px;
+    }
+
+    .promoNavigator {
+        transform: translateX(60%);
+        font-size:0.7em;
+    }
+
+    .promotionsAllBtn {
+        top: 23%;
+    }
+
+    .promotionsHeader {
+        font-size: 1.9em;
+        padding: 10px 0;
+    }
+
+    .promotionItem {
+        height: 150px;
+    }
+
+    .promotionItemCover {
+        height: 150px;
+    }
+  
+    .dayOfferHeader {
+        top: 5%;
+        left: 10%;
+    }
+
+    .timeCounter {
+        top: 22%;
+        left: 10%
+    }
+
+    .productInfo {
+        left: 10%;
+    }
+
+    .dayOfferBuyButtonCnt {
+        bottom: 0%;
+        right: 35%;
+        top: auto;
+    }
+
+    .bottomNavCnt {
+        font-size: 0.8em;
+    }
+
+    .gameItem {
+        width: 90%;
+        height: 50vh;
+        flex-direction: column;
+    }
+
+    .gameImgCnt {
+        height: 50%;
+        width: 100%;
+        display: grid;
+    }
+
+    .gameItemImg {
+        height: 100%;
+        width: 100%;
+        border-radius: 5px 5px 0 0;
+    }
+
+    .gameItemDesc {
+        width: 100%;
+    }
+
+    .gameItemRating {
+        font-size: 1.2em;
+    }
+
+    .descriptionCover {
+        height: 200px;
+        margin: 10px;
+    }
+
+    .gameSection {
+        width:100%;
+    }
+
+    .gameSectionHeader {
+        padding: 1%;
+    }
+
+    .gameHeaderDescription {
+        font-size: 0.6em;
+        width:50%;
+    }
+
+    .descriptionPriceRating {
+        font-size: 0.5em;
+    }
+
+    .descriptionRating {
+        width: 40px;
+        height: 25px;
+    }
+
+    .topNavCnt {
+        font-size: 0.7em;
+    }
+
+    .bottomNavCnt > ul {
+        padding: 0;
+        font-size: 0.8em;
+    }
+
+    .bottomNavCnt > ul > li > ul {
+        font-size: 1.2em;
+    }
+
+    .logoCnt {
+        width: 30%
+    }
+
+    .searchCnt {
+        width: 40%;
+    }
+
+    .buttonsCnt {
+        width: 30%;
+    }
+
+    .nextScButton {
+        width: auto;
+        font-size: 1.2em;
+    }
+
+    .prevScButton {
+        font-size: 1.2em;
+    }
+
+    .productDesc {
+        padding: 0 5px;
+    }
+}

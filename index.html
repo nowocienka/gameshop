@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Game Shop jQuery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/946a1311f4.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  </head>
+  <body>
+    <nav>
+      <div class="topNavCnt">
+        <div class="logoCnt">
+          <a class="logo" href="index.html">
+            <i class="fa-brands fa-d-and-d-beyond logo"></i>
+          </a>
+        </div>
+        <div class="searchCnt">
+          <input type="search" class="searchBar" />
+          <input
+            type="submit"
+            value=""
+            src="https://cdn2.hubspot.net/hubfs/4004166/bioticresearch_website_assets/images/search_icon.png"
+          />
+        </div>
+        <div class="buttonsCnt">
+          <a class="myAccount icon">
+            <i class="fa-solid fa-user"></i>
+          </a>
+          <a class="shoppingCart icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </a>
+        </div>
+      </div>
+      <div class="bottomNavCnt">
+        <ul class="categories">
+          <li id="categoriesShow">
+            <i class="fa-solid fa-bars"></i>
+            Categories
+            <ul id="categoriesList">
+              <li class="categoryItem">
+                <a href="games.html#adventure">Adventure</a>
+              </li>
+              <li class="categoryItem">
+                <a href="games.html#action">Action</a>
+              </li>
+              <li class="categoryItem">
+                <a href="games.html#rpg">RPG</a>
+              </li>
+              <li class="categoryItem">
+                <a href="games.html#puzzle">Puzzle</a>
+              </li>
+              <li class="categoryItem">
+                <a href="games.html#shooter">Shooter</a>
+              </li>
+              <li class="categoryItem">
+                <a href="games.html#racing">Racing</a>
+              </li>
+            </ul>
+          </li>
+          <li><a href="games.html#topgames">Top Games</a></li>
+          <li><a href="games.html#bestsellers">Bestsellers</a></li>
+        </ul>
+      </div>
+    </nav>
+    <section id="mainSlider">
+      <aside class="slider">
+        <div data-index="0" class="sliderElementone">
+          <figure>
+            <img class="sliderPicture" src="./pictures/slider/diablo4.jpg" />
+          </figure>
+        </div>
+        <div data-index="1" class="sliderElement">
+          <figure>
+            <img
+              class="sliderPicture"
+              src="./pictures/slider/hogwart_legacy.jpg"
+            />
+          </figure>
+        </div>
+        <div data-index="2" class="sliderElement">
+          <figure>
+            <img class="sliderPicture" src="./pictures/slider/rdr2.jpg" />
+          </figure>
+        </div>
+      </aside>
+      <div class="sliderPrevButton">
+        <i class="fa-solid fa-chevron-left navbutton"></i>
+      </div>
+      <div class="sliderNextButton">
+        <i class="fa-solid fa-chevron-right navbutton"></i>
+      </div>
+      <div class="navigator">
+        <ul>
+          <li data-index="0" class="slideIndex">
+            <span>0</span>
+          </li>
+          <li data-index="1" class="slideIndex">
+            <span>0</span>
+          </li>
+          <li data-index="2" class="slideIndex">
+            <span>0</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="whyWe">
+      <div class="whyWeElement">
+        <div class="whyWeTitleCnt">
+          <div class="whyWeIconCnt">
+            <i class="fa-solid fa-gamepad whyWeIcon"></i>
+          </div>
+          <span class="whyWeTitle">Latest titles</span>
+        </div>
+        <span class="whyWeDesc">
+          <p>
+            Our store offers the latest titles as well as pre-release editions
+          </p>
+        </span>
+      </div>
+      <div class="whyWeElement">
+        <div class="whyWeTitleCnt">
+          <div class="whyWeIconCnt">
+            <i class="fa-solid fa-lock whyWeIcon"></i>
+          </div>
+          <span class="whyWeTitle">Secure payments</span>
+        </div>
+        <span class="whyWeDesc">
+          <p>We offer 200+ payment methods</p>
+        </span>
+      </div>
+      <div class="whyWeElement">
+        <div class="whyWeTitleCnt">
+          <div class="whyWeIconCnt">
+            <i class="fa-solid fa-user whyWeIcon"></i>
+          </div>
+          <span class="whyWeTitle">Loyal users</span>
+        </div>
+        <span class="whyWeDesc">
+          <p>Over 25 million users in 180 countries</p>
+        </span>
+      </div>
+      <div class="whyWeElement">
+        <div class="whyWeTitleCnt">
+          <div class="whyWeIconCnt">
+            <i class="fa-solid fa-tag whyWeIcon"></i>
+          </div>
+          <span class="whyWeTitle">Wide selection, best prices</span>
+        </div>
+        <span class="whyWeDesc">
+          <p>Over 75 thousand digital products at the best prices</p>
+        </span>
+      </div>
+    </section>
+    <section class="dayOfferCnt">
+      <section class="dayOffer">
+        <div class="dayOfferBackgroundCnt">
+          <figure class="pickgradient">
+            <img
+              loading="lazy"
+              class="dayOfferBackground"
+              src="./pictures/day-offer/background.jpg"
+            />
+          </figure>
+        </div>
+        <div class="dayOfferSection">
+          <div class="dayOfferHeader">
+            <h2>Day offer</h2>
+          </div>
+          <div class="timeCounter">
+            <div class="hourCnt">
+              <div class="timeCounterHr"></div>
+              <span class="timeDesc">Hours</span>
+            </div>
+            <div class="minCnt">
+              <div class="timeCounterMin"></div>
+              <span class="timeDesc">Minutes</span>
+            </div>
+            <div class="secCnt">
+              <div class="timeCounterSec"></div>
+              <span class="timeDesc">Seconds</span>
+            </div>
+          </div>
+          <div class="productInfo">
+            <figure class="imgCnt">
+              <img class="dayOfferCover" src="./pictures/day-offer/cover.jpg" />
+            </figure>
+            <div class="productDesc">
+              <span class="productName">Red Dead Redemption 2 </span>
+              <span class="productFormat">Key - Global</span>
+              <div class="progressBarCnt">
+                <div class="progressBarDesc">
+                  <span class="progressBarCntDescLeft"
+                    >Left: <span class="dayOfferLeft">50</span></span
+                  >
+                  <span class="progressBarCntDescSold">
+                    Sold: <span class="dayOfferSold">0</span></span
+                  >
+                </div>
+                <div class="progressBar">
+                  <div class="progressBarLeft"></div>
+                  <div class="progressBarSold"></div>
+                </div>
+              </div>
+              <div class="priceCnt">
+                <div class="prices">
+                  <span class="promoPrice">199 PLN</span>
+                  <span class="price">299 PLN</span>
+                </div>
+                <span class="discount">33%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="dayOfferBuyButtonCnt">
+        <button type="button" class="dayOfferBuyButton">BUY</button>
+      </div>
+    </section>
+    <section class="promotions">
+      <div class="promoPrevButton">
+        <i class="fa-solid fa-chevron-left navbutton"></i>
+      </div>
+      <div class="promoNextButton">
+        <i class="fa-solid fa-chevron-right navbutton"></i>
+      </div>
+      <div class="promotionsHeader">
+        Check out the special offer, the best games at the lowest prices
+      </div>
+      <div class="promotionsCnt">
+        <!---
+
+        <div class="promotionItem">
+          <figure class="promotionImgCnt">
+            <img
+              class="promotionItemCover"
+              src="./pictures/day-offer/cover.jpg"
+            />
+          </figure>
+          <div class="promotionItemDesc">
+            <span class="promotionItemName">Red Dead Redemption 2</span>
+            <span class="promotionItemLowerPrice">199 PLN</span>
+            <div class="discountCnt">
+              <span class="promotionItemRegularPrice">299 PLN</span>
+              <span class="promotionDiscount">33%</span>
+            </div>
+          </div>
+        </div>
+        <div class="promotionItem">
+          <figure class="promotionImgCnt">
+            <img
+              class="promotionItemCover"
+              src="./pictures/day-offer/cover.jpg"
+            />
+          </figure>
+          <div class="promotionItemDesc">
+            <span class="promotionItemName">Red Dead Redemption 2</span>
+            <span class="promotionItemLowerPrice">199 PLN</span>
+            <div class="discountCnt">
+              <span class="promotionItemRegularPrice">299 PLN</span>
+              <span class="promotionDiscount">33%</span>
+            </div>
+          </div>
+        </div>
+        <div class="promotionItem">
+          <figure class="promotionImgCnt">
+            <img
+              class="promotionItemCover"
+              src="./pictures/day-offer/cover.jpg"
+            />
+          </figure>
+          <div class="promotionItemDesc">
+            <span class="promotionItemName">Red Dead Redemption 2</span>
+            <span class="promotionItemLowerPrice">199 PLN</span>
+            <div class="discountCnt">
+              <span class="promotionItemRegularPrice">299 PLN</span>
+              <span class="promotionDiscount">33%</span>
+            </div>
+          </div>
+        </div>
+        <div class="promotionItem">
+          <figure class="promotionImgCnt">
+            <img
+              class="promotionItemCover"
+              src="./pictures/day-offer/cover.jpg"
+            />
+          </figure>
+          <div class="promotionItemDesc">
+            <span class="promotionItemName">Red Dead Redemption 2</span>
+            <span class="promotionItemLowerPrice">199 PLN</span>
+            <div class="discountCnt">
+              <span class="promotionItemRegularPrice">299 PLN</span>
+              <span class="promotionDiscount">33%</span>
+            </div>
+          </div>
+        </div>
+      --></div>
+      <div class="promoNavigator">
+        <ul class="promoNavigatorList">
+          <!--
+          <li data-index="0" class="promoSlideIndex">
+            <span>0</span>
+          </li>
+          <li data-index="1" class="promoSlideIndex">
+            <span>0</span>
+          </li>
+          <li data-index="2" class="promoSlideIndex">
+            <span>0</span>
+          </li>
+        --></ul>
+      </div>
+      <a href="games.html#promotions">
+        <button class="promotionsAllBtn">SEE ALL</button>
+      </a>
+    </section>
+    <section class="subscription">
+      <figure class="subscriptionBackgroundCnt">
+        <img
+          loading="lazy"
+          class="subscriptionBackground"
+          src="./pictures/layout/subscription_image.jpg"
+        />
+      </figure>
+      <div class="subscriptionCnt">
+        <div class="subscriptionHeader">
+          If you want to stay up to date, subscribe to our newsletter
+        </div>
+        <div class="subscriptionInput">
+          <input type="mail" /><button>
+            <i class="fa-regular fa-paper-plane"></i> Subscribe
+          </button>
+        </div>
+        <div class="subscriptionDesc">
+          By selecting the Subscribe option, you consent to sending commercial
+          communications to your email address
+        </div>
+      </div>
+    </section>
+    <section class="news">
+      <div class="newsPrevButton">
+        <i class="fa-solid fa-chevron-left navbutton"></i>
+      </div>
+      <div class="newsNextButton">
+        <i class="fa-solid fa-chevron-right navbutton"></i>
+      </div>
+      <div class="newsHeader">The latest games, long-awaited titles</div>
+      <div class="newsCnt">
+        <!--
+        <div class="newsItem">
+          <figure class="newsImgCnt">
+            <img
+              class="newsItemImg"
+              src="./pictures/slider/hogwart_legacy.jpg"
+            />
+          </figure>
+          <div class="newsItemDesc">
+            <div class="newsItemName">Hogwarts Legacy</div>
+            <div class="newsItemProducer">Nazwa Producenta</div>
+            <div class="newsItemReleaseDate">23-02-2023</div>
+            <div class="newsItemPrice">149 PLN</div>
+          </div>
+        </div>
+        <div class="newsItem">
+          <figure class="newsImgCnt">
+            <img
+              class="newsItemImg"
+              src="./pictures/slider/hogwart_legacy.jpg"
+            />
+          </figure>
+          <div class="newsItemDesc">
+            <div class="newsItemName">Hogwarts Legacy</div>
+            <div class="newsItemProducer">Nazwa Producenta</div>
+            <div class="newsItemReleaseDate">23-02-2023</div>
+            <div class="newsItemPrice">149 PLN</div>
+          </div>
+        </div>
+        <div class="newsItem">
+          <figure class="newsImgCnt">
+            <img
+              class="newsItemImg"
+              src="./pictures/slider/hogwart_legacy.jpg"
+            />
+          </figure>
+          <div class="newsItemDesc">
+            <div class="newsItemName">Hogwarts Legacy</div>
+            <div class="newsItemProducer">Nazwa Producenta</div>
+            <div class="newsItemReleaseDate">23-02-2023</div>
+            <div class="newsItemPrice">149 PLN</div>
+          </div>
+        </div>
+      --></div>
+      <a href="games.html#newest"
+        ><button class="newsAllBtn">SEE ALL</button></a
+      >
+    </section>
+    <section class="footer">
+      <div class="copyright">shadowDev.com</div>
+    </section>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
